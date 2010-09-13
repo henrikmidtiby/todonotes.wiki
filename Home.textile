@@ -2,3 +2,6 @@ Welcome to the todonotes-a-latex-package wiki!
 
 Useful tips:
 * [[Line spacing in todo notes]]
+
+Ideas for future development:
+* Does anybody know how to implement a sorted alphabetically list of todonotes?
