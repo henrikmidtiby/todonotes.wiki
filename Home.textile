@@ -1,1 +1,4 @@
 Welcome to the todonotes-a-latex-package wiki!
+
+Useful tips:
+* [[Line spacing in todo notes]]
