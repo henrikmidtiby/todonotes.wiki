@@ -5,3 +5,4 @@ Useful tips:
 
 Ideas for future development:
 * Does anybody know how to implement a sorted alphabetically list of todonotes?
+* Since two-column documents often don't have space for comments, would be possible to print the text in the odd pages and the comments on the even pages? This way, in side-by-side visualization mode the comments on the right page would connect to the text on the left page.
